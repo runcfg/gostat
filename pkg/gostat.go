@@ -1,6 +1,6 @@
-// 'runtime' package provides instrumentation for Go programs.
+// package provides instrumentation for Go programs.
 // for analysis by the GoStat CLI tool.
-package runtime
+package pkg
 
 import (
 	"encoding/json"

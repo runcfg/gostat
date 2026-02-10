@@ -1,10 +1,10 @@
-package runtime_test
+package pkg_test
 
 import (
 	"fmt"
 	"time"
 
-	"github.com/runcfg/gostat/runtime"
+	runtime "github.com/runcfg/gostat/pkg"
 )
 
 func ExampleInit() {

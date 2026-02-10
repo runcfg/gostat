@@ -5,7 +5,7 @@ Go runtime instrumentation library for collecting execution data from your appli
 ## Installation
 
 ```bash
-go get github.com/runcfg/gostat/runtime
+go get github.com/runcfg/gostat/pkg
 ```
 
 ## Quick Start
@@ -16,7 +16,7 @@ package main
 import (
     "time"
 
-    "github.com/runcfg/gostat/runtime"
+    runtime "github.com/runcfg/gostat/pkg"
 )
 
 func main() {
